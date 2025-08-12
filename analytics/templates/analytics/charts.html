@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>analytics</h2>
+{% if message %}<p>{{ message }}</p>{% else %}
+{% load static %}
+    <img src="{% static 'charts/pie.png' %}" class="img-fluid" alt="Pie Chart">
+    <img src="{% static 'charts/line.png' %}" class="img-fluid" alt="Line Chart">
+{% endif %}
+{% endblock %}
